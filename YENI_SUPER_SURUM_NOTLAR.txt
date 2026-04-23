@@ -1,0 +1,18 @@
+YENI SUPER SURUM NASIL YUKLENIR
+
+1. Bu yeni paketi indir.
+2. ZIP'i ac.
+3. GitHub repo icinde Code sekmesine git.
+4. index.html dosyasina tikla.
+5. Sag ustte kalem isaretine bas ya da dosyayi silip yeniden yukle.
+6. Yeni paketteki index.html dosyasini repoya yukle.
+7. baba-ben.jpeg dosyasini da ayni sekilde degistir.
+8. Commit changes bas.
+9. 1-2 dakika bekle.
+10. Linkini yenile.
+
+Daha sonra profesyonel fotograf gonderince:
+- Sadece yeni fotonun adini baba-ben.jpeg yap
+- Repoda eski baba-ben.jpeg yerine yukle
+- Commit changes bas
+- Site otomatik yeni foto ile guncellenir
